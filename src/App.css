@@ -1,0 +1,13 @@
+body{
+  background-color: cornsilk !important;
+}
+.btn-peru{
+  background-color: peru !important;
+}
+.col-bg-1 {
+  margin: 25px;
+  background-color: white;
+}
+#displayCode{
+  margin: 50px  ;
+}
